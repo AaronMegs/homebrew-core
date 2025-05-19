@@ -4,6 +4,7 @@ class Malcontent < Formula
   url "https://github.com/chainguard-dev/malcontent/archive/refs/tags/v1.10.3.tar.gz"
   sha256 "a57e3d7d6419e407a2dfe608f0629eab70817925df230b3f308256e1967c0e8b"
   license "Apache-2.0"
+  revision 1
   head "https://github.com/chainguard-dev/malcontent.git", branch: "main"
 
   bottle do
